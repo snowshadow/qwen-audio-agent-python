@@ -216,9 +216,9 @@
   "devDependencies": {
     "concurrently": "^9.2.0",
     "electron-builder": "26.18.0",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.14.0"
+    "globals": "17.15.0"
   },
   "overrides": {
     "@hono/node-server": "2.0.12",
