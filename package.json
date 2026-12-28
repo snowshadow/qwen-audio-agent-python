@@ -226,7 +226,6 @@
     "@electron/universal": "3.0.6",
     "body-parser": "2.4.0",
     "cross-spawn": "7.1.1",
-    "tar": "8.0.2",
-    "vite": "7.3.8"
+    "tar": "8.0.2"
   }
 }
